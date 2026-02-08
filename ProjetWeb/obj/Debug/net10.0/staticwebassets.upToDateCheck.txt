@@ -1,0 +1,2 @@
+wwwroot\index.html
+C:\Users\Zineb\OneDrive\Documents\MASTER\ProjetWeb\ProjetWeb\wwwroot\index.html

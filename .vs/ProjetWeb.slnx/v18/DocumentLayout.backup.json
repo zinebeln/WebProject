@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\migrations\\20260208154456_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\migrations\\20260208154456_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\projetweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\projetweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\data\\appbdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\data\\appbdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\controllers\\rawmaterialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\controllers\\rawmaterialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\services\\rawmaterialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\services\\rawmaterialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\services\\irawmaterialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\services\\irawmaterialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\services\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\services\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\services\\isupplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\services\\isupplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\models\\rawmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\models\\rawmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|c:\\users\\zineb\\onedrive\\documents\\master\\projetweb\\projetweb\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAFDA3-0CFD-C9F6-9533-86A26511FF14}|ProjetWeb\\ProjetWeb.csproj|solutionrelative:projetweb\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ProjetWeb\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\wwwroot\\index.html",
+              "RelativeToolTip": "ProjetWeb\\wwwroot\\index.html",
+              "ViewState": "AgIAAPECAAAAAAAAAAAAAP4CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-02-08T16:19:24.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260208154456_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Migrations\\20260208154456_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Migrations\\20260208154456_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Migrations\\20260208154456_InitialCreate.cs",
+              "RelativeToolTip": "ProjetWeb\\Migrations\\20260208154456_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:44:56.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProjetWeb\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProjetWeb\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T15:42:26.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjetWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\appsettings.json",
+              "RelativeToolTip": "ProjetWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T14:51:32.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Program.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Program.cs",
+              "RelativeToolTip": "ProjetWeb\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:07:32.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppBdContext.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Data\\AppBdContext.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Data\\AppBdContext.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Data\\AppBdContext.cs",
+              "RelativeToolTip": "ProjetWeb\\Data\\AppBdContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:55:10.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjetWeb.csproj",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\ProjetWeb.csproj",
+              "RelativeDocumentMoniker": "ProjetWeb\\ProjetWeb.csproj",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\ProjetWeb.csproj",
+              "RelativeToolTip": "ProjetWeb\\ProjetWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-08T14:27:30.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\ProductService.cs",
+              "RelativeToolTip": "ProjetWeb\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:58:29.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProjetWeb\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:03:47.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRawMaterialService.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\IRawMaterialService.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Services\\IRawMaterialService.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\IRawMaterialService.cs",
+              "RelativeToolTip": "ProjetWeb\\Services\\IRawMaterialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:01:29.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RawMaterialService.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\RawMaterialService.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Services\\RawMaterialService.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\RawMaterialService.cs",
+              "RelativeToolTip": "ProjetWeb\\Services\\RawMaterialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:01:47.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SuppliersController.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Controllers\\SuppliersController.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Controllers\\SuppliersController.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Controllers\\SuppliersController.cs",
+              "RelativeToolTip": "ProjetWeb\\Controllers\\SuppliersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:04:45.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SupplierService.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\SupplierService.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Services\\SupplierService.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\SupplierService.cs",
+              "RelativeToolTip": "ProjetWeb\\Services\\SupplierService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:00:38.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RawMaterialsController.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Controllers\\RawMaterialsController.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Controllers\\RawMaterialsController.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Controllers\\RawMaterialsController.cs",
+              "RelativeToolTip": "ProjetWeb\\Controllers\\RawMaterialsController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:05:38.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ISupplierService.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\ISupplierService.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Services\\ISupplierService.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\ISupplierService.cs",
+              "RelativeToolTip": "ProjetWeb\\Services\\ISupplierService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:59:49.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Services\\IProductService.cs",
+              "RelativeToolTip": "ProjetWeb\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:56:52.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RawMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Models\\RawMaterial.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Models\\RawMaterial.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Models\\RawMaterial.cs",
+              "RelativeToolTip": "ProjetWeb\\Models\\RawMaterial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:54:24.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Models\\Supplier.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Models\\Supplier.cs",
+              "RelativeToolTip": "ProjetWeb\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:53:24.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProjetWeb\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Zineb\\OneDrive\\Documents\\MASTER\\ProjetWeb\\ProjetWeb\\Models\\Product.cs",
+              "RelativeToolTip": "ProjetWeb\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:52:25.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
